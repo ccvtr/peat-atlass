@@ -1,0 +1,263 @@
+@media (max-width: 1000px) {
+    .section-padding {
+        padding: 85px 6%;
+    }
+
+    .navbar {
+        padding: 0 6%;
+    }
+
+    .hero {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .hero-bottom {
+        left: 6%;
+        right: 6%;
+    }
+
+    .mountain-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-content {
+        gap: 40px;
+    }
+
+    .safety-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+}
+
+@media (max-width: 650px) {
+    .navbar {
+        height: 72px;
+        padding: 0 6%;
+    }
+
+    .logo {
+        font-size: 16px;
+    }
+
+    .menu-toggle {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        padding: 8px;
+    }
+
+    .menu-toggle span {
+        width: 23px;
+        height: 2px;
+        background: white;
+        display: block;
+    }
+
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        right: 0;
+        padding: 25px 6%;
+        background: var(--forest);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 22px;
+    }
+
+    .nav-menu.open {
+        display: flex;
+    }
+
+    .hero {
+        min-height: 690px;
+        height: 90vh;
+        padding: 120px 6% 90px;
+        background-position: center;
+    }
+
+    .hero-content h1 {
+        font-size: 58px;
+    }
+
+    .hero-description {
+        font-size: 12px;
+    }
+
+    .hero-bottom {
+        left: 6%;
+        right: 6%;
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .section-padding {
+        padding: 75px 6%;
+    }
+
+    .section-heading h2 {
+        font-size: 43px;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin-top: 30px;
+    }
+
+    .about-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stat-item {
+        min-height: 110px;
+        padding: 18px;
+    }
+
+    .stat-item h3 {
+        font-size: 35px;
+    }
+
+    .explore-heading {
+        align-items: flex-start;
+    }
+
+    .mountain-count {
+        padding-top: 8px;
+    }
+
+    .mountain-count span {
+        font-size: 40px;
+    }
+
+    .filter-area {
+        align-items: stretch;
+        margin: 30px 0;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+
+    .filter-buttons {
+        width: 100%;
+    }
+
+    .filter-btn {
+        flex: 1;
+        padding: 12px 8px;
+        font-size: 10px;
+    }
+
+    .mountain-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .card-image {
+        height: 230px;
+    }
+
+    .card-content {
+        padding: 22px;
+    }
+
+    .card-content > p:not(.card-category) {
+        min-height: auto;
+    }
+
+    .quote-section {
+        padding: 90px 6%;
+    }
+
+    .quote-content h2 {
+        font-size: 35px;
+    }
+
+    .safety-grid {
+        grid-template-columns: 1fr;
+        margin-top: 35px;
+    }
+
+    .safety-card {
+        min-height: auto;
+    }
+
+    .safety-note {
+        padding: 23px;
+    }
+
+    .modal {
+        padding: 12px;
+    }
+
+    .modal-content {
+        max-height: 94vh;
+    }
+
+    .modal-image {
+        height: 220px;
+    }
+
+    .modal-body {
+        padding: 25px 20px;
+    }
+
+    .modal-body h2 {
+        font-size: 30px;
+    }
+
+    .modal-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .footer {
+        padding: 40px 6% 20px;
+    }
+
+    .footer-top {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        line-height: 1.7;
+    }
+}
+
+@media (max-width: 380px) {
+    .hero-content h1 {
+        font-size: 49px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .section-heading h2 {
+        font-size: 37px;
+    }
+
+    .explore-heading {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .mountain-count {
+        text-align: left;
+    }
+
+    .filter-btn {
+        font-size: 9px;
+    }
+}
