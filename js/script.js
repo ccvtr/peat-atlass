@@ -1,4 +1,3 @@
-
 const mountainData = {
     gede: {
         name: "Gunung Gede",
@@ -199,8 +198,6 @@ const mountainModal = document.getElementById("mountainModal");
 const modalBackdrop = document.getElementById("modalBackdrop");
 const modalClose = document.getElementById("modalClose");
 
-const modalImage = document.getElementById("modalImage");
-const modalLocation = document.getElementById("modalLocation");
 const modalCategory = document.getElementById("modalCategory");
 const modalTitle = document.getElementById("modalTitle");
 const modalHeight = document.getElementById("modalHeight");
@@ -215,10 +212,6 @@ function openMountainDetail(mountainKey) {
 
     if (!mountain) return;
 
-    modalImage.src = mountain.image;
-    modalImage.alt = mountain.name;
-
-    modalLocation.textContent = mountain.place;
     modalCategory.textContent = mountain.category;
     modalTitle.textContent = mountain.name;
     modalHeight.textContent = mountain.height;
